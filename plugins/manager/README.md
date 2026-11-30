@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/andreacw96/manager-skill/main/docs/brand/banner.png" width="500" alt="manager, a Claude Code plugin" />
+  <img src="https://raw.githubusercontent.com/andreacw96/skills/main/plugins/manager/docs/brand/banner.png" width="500" alt="manager, a Claude Code plugin" />
 </p>
 
 # manager
@@ -15,20 +15,20 @@ Requires `git`.
 In Claude Code:
 
 ```
-/plugin marketplace add andreacw96/manager-skill
-/plugin install manager@manager-skill
+/plugin marketplace add andreacw96/skills
+/plugin install manager@andreacw96-skills
 ```
 
 With the [skills CLI](https://github.com/vercel-labs/skills), which also works with other agents (Cursor, Codex, and more):
 
 ```bash
-npx skills add andreacw96/manager-skill
+npx skills add andreacw96/skills --skill manager
 ```
 
 To install it without any tool, copy the skill folder by hand:
 
 ```bash
-git clone https://github.com/andreacw96/manager-skill /tmp/manager-skill && mkdir -p ~/.claude/skills && cp -r /tmp/manager-skill/skills/manager ~/.claude/skills/
+git clone https://github.com/andreacw96/skills /tmp/andreacw96-skills && mkdir -p ~/.claude/skills && cp -r /tmp/andreacw96-skills/plugins/manager/skills/manager ~/.claude/skills/
 ```
 
 ## Use
@@ -59,4 +59,4 @@ In the CLI, IDE extensions and other clients, all workers are subagents (the `Ag
 
 ## License
 
-MIT
+MIT. Previously published as `andreacw96/manager-skill`.

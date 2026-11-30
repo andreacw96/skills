@@ -1,11 +1,11 @@
 {
   "name": "manager",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "description": "Manager mode: Claude plans, briefs, verifies and reports while sessions or subagents do the work, each on the cheapest capable model.",
   "author": {
     "name": "Andrea Tombolato"
   },
-  "repository": "https://github.com/andreacw96/manager-skill",
+  "repository": "https://github.com/andreacw96/skills",
   "license": "MIT",
   "keywords": [
     "orchestration",

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/andreacw96/nestjs-prisma-skill/main/docs/brand/banner.png" width="500" alt="nestjs-prisma, a Claude Code plugin" />
+  <img src="https://raw.githubusercontent.com/andreacw96/skills/main/plugins/nestjs-prisma/docs/brand/banner.png" width="500" alt="nestjs-prisma, a Claude Code plugin" />
 </p>
 
 # nestjs-prisma
@@ -13,20 +13,20 @@ Without it, each new endpoint tends to come out a little different: one returns 
 In Claude Code:
 
 ```
-/plugin marketplace add andreacw96/nestjs-prisma-skill
-/plugin install nestjs-prisma@nestjs-prisma-skill
+/plugin marketplace add andreacw96/skills
+/plugin install nestjs-prisma@andreacw96-skills
 ```
 
 With the [skills CLI](https://github.com/vercel-labs/skills), which also works with other agents (Cursor, Codex, and more):
 
 ```bash
-npx skills add andreacw96/nestjs-prisma-skill
+npx skills add andreacw96/skills --skill nestjs-prisma
 ```
 
 To install it without any tool, copy the skill folder by hand:
 
 ```bash
-git clone https://github.com/andreacw96/nestjs-prisma-skill /tmp/nestjs-prisma-skill && mkdir -p ~/.claude/skills && cp -r /tmp/nestjs-prisma-skill/skills/nestjs-prisma ~/.claude/skills/
+git clone https://github.com/andreacw96/skills /tmp/andreacw96-skills && mkdir -p ~/.claude/skills && cp -r /tmp/andreacw96-skills/plugins/nestjs-prisma/skills/nestjs-prisma ~/.claude/skills/
 ```
 
 ## Use
@@ -60,4 +60,4 @@ Written for NestJS 11 (Express 5), Prisma 7 with a driver adapter, PostgreSQL, a
 
 ## License
 
-MIT
+MIT. Previously published as `andreacw96/nestjs-prisma-skill`.

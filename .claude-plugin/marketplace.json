@@ -1,0 +1,19 @@
+{
+  "name": "andreacw96-skills",
+  "description": "Andrea Tombolato's agent skills for Claude Code: manager mode and NestJS + Prisma conventions.",
+  "owner": {
+    "name": "Andrea Tombolato"
+  },
+  "plugins": [
+    {
+      "name": "manager",
+      "source": "./plugins/manager",
+      "description": "Manager mode: Claude plans, briefs, verifies and reports while sessions or subagents do the work."
+    },
+    {
+      "name": "nestjs-prisma",
+      "source": "./plugins/nestjs-prisma",
+      "description": "Conventions for production NestJS + Prisma APIs: auth, validation, pagination, envelopes, errors and Prisma usage."
+    }
+  ]
+}
