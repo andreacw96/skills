@@ -33,6 +33,7 @@ This skill changes source code and config files. It never changes a deployed env
 10. **Validate at the handler boundary.** Use `readValidatedBody`, `getValidatedQuery` and `getValidatedRouterParams`. State changes use POST, PUT, PATCH or DELETE with a JSON body and pass a cross-site write guard.
 11. **Untrusted URLs and HTML go through one gate.** `safeUrl` for `href`/`src`, `safeRedirect` for `?redirect=`, server-side sanitizing before any `v-html`.
 12. **Key data by every input.** A `useFetch`/`useAsyncData` key includes each value the request depends on, locale included. In SSR, use `useFetch` or `useRequestFetch()` so the request's cookies are forwarded.
+13. **A public page is not done until it is indexable, translated and accessible.** Own title and description, absolute canonical and `og:image`, `noindex` on private, legal-only and non-production pages. Every string in every locale, `<html lang>` set (in `error.vue` too). Skip link, exactly one `<main>`, focus moved on route change, visible focus, keyboard and contrast checked in every theme. Details in `references/i18n-seo-a11y.md`.
 
 ## Procedures
 
@@ -85,11 +86,12 @@ Report findings in severity order: `[critical]`, then `[high]`, then `[medium]`.
 - [ ] `[high]` Server routes trim upstream data to what the page renders.
 - [ ] `[high]` Auth routes are rate-limited by a client IP taken from a trusted proxy header.
 - [ ] `[high]` No upstream error message reaches the UI; `error.vue` is status-driven.
+- [ ] `[high]` Public pages have their own title and description, absolute canonical and `og:image`; private and non-production pages are `noindex`.
+- [ ] `[high]` Every locale file has the same keys; `<html lang>`, `hreflang` and `og:locale` come from `useLocaleHead()`, in `error.vue` too.
+- [ ] `[high]` Skip link, exactly one `<main>`, focus moved on route change, visible focus and keyboard access.
 - [ ] `[medium]` `useFetch`/`useAsyncData` keys cover every input, locale included; no setup-time `$fetch` for first-render data.
 - [ ] `[medium]` Security headers are set (`references/security.md`).
 - [ ] `[medium]` No `process.env` outside `nuxt.config.ts`; outgoing calls have a timeout.
-- [ ] `[medium]` Locale files have the same keys; `<html lang>` is set in `error.vue` too.
-- [ ] `[medium]` Skip link, one `<main>`, focus moved on route change.
 
 ## References
 

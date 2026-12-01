@@ -1,6 +1,6 @@
 # i18n, SEO, accessibility and front-end details
 
-Production details for public pages. Implements the "Add a public page" procedure and the `[medium]` checklist items.
+Production details for public pages. Implements golden rule 13, the "Add a public page" procedure and its `[high]` checklist items.
 
 ## i18n (`@nuxtjs/i18n` 10)
 
