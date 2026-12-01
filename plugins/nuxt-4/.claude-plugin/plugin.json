@@ -1,6 +1,6 @@
 {
   "name": "nuxt-4",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Production conventions for Nuxt 4 apps as a backend-for-frontend: Nitro routes in front of every API, httpOnly cookie sessions refreshed on the server, and no secrets or private data in the SSR payload.",
   "author": {
     "name": "Andrea Tombolato"
