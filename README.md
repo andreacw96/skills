@@ -12,6 +12,7 @@ Agent skills for Claude Code that also install into Cursor, Codex and other agen
 |-|-------|--------------|-----------|
 | <img src="plugins/manager/.claude-plugin/icon.png" width="32" alt="" /> | [manager](plugins/manager) | Claude plans, briefs, verifies and reports while sessions or subagents do the work, each on the cheapest capable model | [page](https://skills.sh/andreacw96/skills/manager) |
 | <img src="plugins/nestjs-prisma/.claude-plugin/icon.png" width="32" alt="" /> | [nestjs-prisma](plugins/nestjs-prisma) | Conventions for NestJS + Prisma APIs: closed routes by default, ownership checks, one response and error contract | [page](https://skills.sh/andreacw96/skills/nestjs-prisma) |
+| <img src="plugins/nuxt-4/.claude-plugin/icon.png" width="32" alt="" /> | [nuxt-4](plugins/nuxt-4) | Conventions for Nuxt 4 apps: Nitro in front of every API, httpOnly cookie sessions, no secrets or private data in the SSR payload | [page](https://skills.sh/andreacw96/skills/nuxt-4) |
 
 Each skill's README covers usage.
 

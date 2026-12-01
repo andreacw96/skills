@@ -1,0 +1,23 @@
+{
+  "name": "nuxt-4",
+  "version": "0.1.0",
+  "description": "Production conventions for Nuxt 4 apps as a backend-for-frontend: Nitro routes in front of every API, httpOnly cookie sessions refreshed on the server, and no secrets or private data in the SSR payload.",
+  "author": {
+    "name": "Andrea Tombolato"
+  },
+  "repository": "https://github.com/andreacw96/skills",
+  "license": "MIT",
+  "keywords": [
+    "nuxt",
+    "nuxt4",
+    "nitro",
+    "bff",
+    "ssr",
+    "security",
+    "auth",
+    "i18n",
+    "seo",
+    "typescript"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

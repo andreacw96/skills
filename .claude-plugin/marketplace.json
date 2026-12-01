@@ -1,6 +1,6 @@
 {
   "name": "andreacw96-skills",
-  "description": "Andrea Tombolato's agent skills for Claude Code: manager mode and NestJS + Prisma conventions.",
+  "description": "Andrea Tombolato's agent skills for Claude Code: manager mode, NestJS + Prisma and Nuxt 4 conventions.",
   "owner": {
     "name": "Andrea Tombolato"
   },
@@ -14,6 +14,11 @@
       "name": "nestjs-prisma",
       "source": "./plugins/nestjs-prisma",
       "description": "Conventions for production NestJS + Prisma APIs: auth, validation, pagination, envelopes, errors and Prisma usage."
+    },
+    {
+      "name": "nuxt-4",
+      "source": "./plugins/nuxt-4",
+      "description": "Production conventions for Nuxt 4: a Nitro BFF in front of every API, httpOnly cookie sessions, SSR without leaks, i18n, SEO and accessibility details."
     }
   ]
 }
