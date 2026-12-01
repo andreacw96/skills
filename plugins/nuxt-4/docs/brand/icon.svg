@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <rect width="512" height="512" rx="112" fill="#211b1d"/>
-  <g stroke-linejoin="round" stroke-width="24">
-    <path d="M92 388L170 232L250 388Z" fill="#7a3a33" stroke="#7a3a33"/>
-    <path d="M286 388L358 276L430 388Z" fill="#b5584a" stroke="#b5584a"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="26">
+    <path d="M64 392L158 238L214 316L300 132L448 392Z" fill="#ff6f5b" fill-opacity=".12" stroke="#ff6f5b"/>
+    <path d="M262 208l22 18 16-14 18 16 16-14" stroke="#ff8a75" stroke-width="18"/>
   </g>
-  <path d="M256 92L384 392H128Z" fill="#ff6f5b" stroke="#211b1d" stroke-width="20" stroke-linejoin="round" paint-order="stroke"/>
-  <path d="M256 92L384 392H128Z" fill="#ff6f5b" stroke="#ff6f5b" stroke-width="24" stroke-linejoin="round"/>
-  <circle cx="256" cy="282" r="24" fill="#211b1d"/>
-  <path d="M256 294l-16 62h32z" fill="#211b1d" stroke="#211b1d" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M278 392v-34a22 22 0 0 1 44 0v34z" fill="#ff8a75"/>
 </svg>
