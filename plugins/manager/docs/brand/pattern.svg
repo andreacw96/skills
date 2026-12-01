@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 580">
+<!-- Glyph: Lucide network, ISC licence -->
+<defs><g id="g" transform="scale(1.5)" fill="none" stroke="#33bf89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="16" y="16" width="6" height="6" rx="1" />
+    <rect x="2" y="16" width="6" height="6" rx="1" />
+    <rect x="9" y="2" width="6" height="6" rx="1" />
+    <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+    <path d="M12 12V8" />
+</g></defs>
+<g opacity=".5">
+<use href="#g" x="20" y="20"/>
+<use href="#g" x="115" y="20"/>
+<use href="#g" x="210" y="20"/>
+<use href="#g" x="305" y="20"/>
+<use href="#g" x="400" y="20"/>
+<use href="#g" x="67" y="115"/>
+<use href="#g" x="162" y="115"/>
+<use href="#g" x="257" y="115"/>
+<use href="#g" x="352" y="115"/>
+<use href="#g" x="20" y="210"/>
+<use href="#g" x="115" y="210"/>
+<use href="#g" x="210" y="210"/>
+<use href="#g" x="305" y="210"/>
+<use href="#g" x="400" y="210"/>
+<use href="#g" x="67" y="305"/>
+<use href="#g" x="162" y="305"/>
+<use href="#g" x="257" y="305"/>
+<use href="#g" x="352" y="305"/>
+<use href="#g" x="20" y="400"/>
+<use href="#g" x="115" y="400"/>
+<use href="#g" x="210" y="400"/>
+<use href="#g" x="305" y="400"/>
+<use href="#g" x="400" y="400"/>
+<use href="#g" x="67" y="495"/>
+<use href="#g" x="162" y="495"/>
+<use href="#g" x="257" y="495"/>
+<use href="#g" x="352" y="495"/>
+<use href="#g" x="20" y="590"/>
+<use href="#g" x="115" y="590"/>
+<use href="#g" x="210" y="590"/>
+<use href="#g" x="305" y="590"/>
+<use href="#g" x="400" y="590"/>
+</g>
+</svg>

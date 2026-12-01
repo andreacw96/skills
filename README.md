@@ -46,4 +46,4 @@ Repo layout and how to add a skill: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). Plugin icons: see [CREDITS.md](CREDITS.md).

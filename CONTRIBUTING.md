@@ -21,7 +21,7 @@ Claude Code finds each plugin through the `source` path in `marketplace.json`. T
 2. Add `plugins/<name>/.claude-plugin/plugin.json` with `name`, `version`, `description`, `author`, `"repository": "https://github.com/andreacw96/skills"` and `license`.
 3. Add an entry to `.claude-plugin/marketplace.json`: `name`, `"source": "./plugins/<name>"`, `description`.
 4. Write `plugins/<name>/README.md` and add a row to the table in the root `README.md`, with the icon, a link to the plugin folder and the skills.sh page `https://skills.sh/andreacw96/skills/<name>`.
-5. Optional brand assets: copy `docs/brand/` from another plugin, edit `banner.html`, `icon.svg` and the background SVG, then run `render.sh`. It writes `docs/brand/banner.png` and `.claude-plugin/icon.png`. Add `"icon": ".claude-plugin/icon.png"` to `plugin.json`.
+5. Optional brand assets: copy `docs/brand/` from another plugin. Icons come from [Lucide](https://lucide.dev) (ISC, see `CREDITS.md`): pick a glyph, paste its paths into the `icon.svg` and `pattern.svg` templates and keep the template layout. Edit `banner.html`, then run `render.sh`. It writes `docs/brand/banner.png` and `.claude-plugin/icon.png`. Add `"icon": ".claude-plugin/icon.png"` to `plugin.json`.
 6. Run `claude plugin validate .` from the repo root.
 
 The root `docs/brand/` images (`banner.png`, `social.png`) don't list skills, so they never need re-rendering when you add one. To change them, edit the HTML and run `docs/brand/render.sh`, then upload `social.png` again in the GitHub repo settings under Social preview.
